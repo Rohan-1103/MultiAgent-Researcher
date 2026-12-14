@@ -30,7 +30,7 @@ st.markdown("""
 with st.sidebar:
     st.markdown("### 🛠️ Framework Engine")
     st.caption("Orchestrator: **LangGraph v0.2**")
-    st.caption("Backend LLM: **Groq / Llama-3.3-70b**")
+    st.caption("Backend LLM: **Groq / openai/gpt-oss-120b**")
     st.divider()
     
     st.markdown("### ⚙️ Pipeline Parameters")

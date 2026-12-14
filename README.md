@@ -374,7 +374,7 @@ insightengine-ai/
 | Layer         | Technologies                       |
 | ------------- | ---------------------------------- |
 | Orchestration | LangGraph                          |
-| LLM Backend   | Groq (Llama-3.3-70B)               |
+| LLM Backend   | Groq (openai/gpt-oss-120b)               |
 | Framework     | LangChain                          |
 | Search Engine | Tavily Search API                  |
 | Scraping      | BeautifulSoup, Markdown Extraction |
