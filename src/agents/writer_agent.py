@@ -3,7 +3,7 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_groq import ChatGroq
 from src.config import settings
 
-llm = ChatGroq(model="openai/gpt-oss-120b-", temperature=0, groq_api_key=settings.GROQ_API_KEY)
+llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0, groq_api_key=settings.GROQ_API_KEY)
 
 writer_prompt = ChatPromptTemplate.from_messages([
     ("system", (

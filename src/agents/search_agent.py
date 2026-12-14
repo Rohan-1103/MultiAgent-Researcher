@@ -3,7 +3,7 @@ from langchain_groq import ChatGroq
 from src.config import settings
 from src.tools.search import web_search
 
-llm = ChatGroq(model="openai/gpt-oss-120b-", temperature=0, groq_api_key=settings.GROQ_API_KEY)
+llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0, groq_api_key=settings.GROQ_API_KEY)
 
 # [CRITICAL UPDATE]: Enforce 'tool_choice' so the model cannot bypass the tool
 search_llm = llm.bind_tools([web_search], tool_choice="web_search")
