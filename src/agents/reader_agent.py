@@ -3,7 +3,7 @@ from langchain_groq import ChatGroq
 from src.config import settings
 from src.tools.scraper import scrape_url
 
-llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0, groq_api_key=settings.GROQ_API_KEY)
+llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0, groq_api_key=settings.GROQ_API_KEY)
 
 # [CRITICAL UPDATE]: Enforce 'tool_choice' to guarantee URL extraction
 reader_llm = llm.bind_tools([scrape_url], tool_choice="scrape_url")
